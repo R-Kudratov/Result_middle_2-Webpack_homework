@@ -1,6 +1,8 @@
 import { data } from "./data";
 import pauseIcon from "./assets/icons/pause.svg";
 
+import "./index.css";
+
 const buttonsContainer = document.querySelector(".controls__buttons");
 const volumeInput = document.getElementById("volume");
 
